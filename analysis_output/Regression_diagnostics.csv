@@ -1,0 +1,10 @@
+"statistic","value"
+"N",14248
+"R2 PA total-association model",0.273952073667198
+"R2 UL total-association model",0.273901213318043
+"Maximum GVIF PA model",1.31337190507781
+"Maximum GVIF UL model",1.47233219986245
+"Maximum Cook distance PA model",0.00132728867715563
+"CES-D-10 Cronbach alpha",0.790096072689952
+"PA zero values, n",1196
+"PA values at standard truncated maximum 19278, n",282

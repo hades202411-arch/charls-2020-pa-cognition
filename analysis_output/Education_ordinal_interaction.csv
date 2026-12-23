@@ -1,0 +1,2 @@
+"analysis","term","beta","se","ci_low","ci_high","p","n","r2","note"
+"Education interaction","PA x ordinal education code (1-11)",0.026638851362339,0.007485205207556,0.0119668713957275,0.0413108313289504,0.000373669964130785,14248,0.355398648986846,"Exact years of schooling unavailable in the public categorical items"

@@ -1,0 +1,2 @@
+"analysis","term","beta","se","ci_low","ci_high","p","n","r2","note"
+"Natural cubic spline","Nonlinearity likelihood-ratio test",NA,NA,NA,NA,0.000000345787531003626,14248,0.275275774612099,"Knots at 198, 3348, 12078 MET-min/week (10th/50th/90th percentiles); df=1"

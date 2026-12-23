@@ -1,0 +1,2 @@
+"analysis","term","beta","se","ci_low","ci_high","p","n","r2","note"
+"Quadratic model","Turning point, MET-min/week",3031.02595615698,1506.10554596343,79.1133291526149,5982.93858316134,NA,14248,0.274628146182788,"7315 participants above point estimate; delta-method CI"

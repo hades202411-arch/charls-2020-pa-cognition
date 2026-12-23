@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use these materials, please cite this repository and the associated article."
+type: software
+title: "Code and aggregate outputs for: Associations of Physical Activity, Unhealthy Lifestyles, Depressive Symptoms, and Cognitive Function among Middle-Aged and Older Chinese Adults"
+version: 1.0.0
+date-released: "2026-12-23"
+authors:
+  - family-names: Guo
+    given-names: Yugang
+    orcid: "https://orcid.org/0000-0002-8013-904X"
+  - family-names: Li
+    given-names: Jiahui
+  - family-names: Liu
+    given-names: Jinyi
+license: MIT
+repository-code: "https://github.com/hades202411-arch/charls-2020-pa-cognition"
+keywords:
+  - CHARLS
+  - physical activity
+  - cognitive function
+  - depressive symptoms
+  - restricted cubic spline

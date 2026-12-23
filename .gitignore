@@ -1,0 +1,21 @@
+# CHARLS raw data and intermediate objects (not redistributed)
+data/raw/
+data/*.csv
+data/*.rds
+output/
+
+# Python / R artefacts
+__pycache__/
+*.pyc
+.Rhistory
+.RData
+.Rproj.user/
+
+# Generated figure files (run the scripts to recreate them)
+figures/*.png
+
+# Keep the explanatory folders tracked
+!data/README.md
+!data/.gitkeep
+!figures/README.md
+!figures/.gitkeep

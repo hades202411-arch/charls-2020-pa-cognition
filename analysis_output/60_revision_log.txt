@@ -1,0 +1,22 @@
+During startup - Warning messages:
+1: Setting LC_COLLATE=C.UTF-8 failed 
+2: Setting LC_CTYPE=C.UTF-8 failed 
+3: Setting LC_MONETARY=C.UTF-8 failed 
+4: Setting LC_TIME=C.UTF-8 failed 
+30 setup done. output dir: ./output/clean_v3
+Warning messages:
+1: package 'dplyr' was built under R version 4.5.3 
+2: package 'data.table' was built under R version 4.5.3 
+3: package 'openxlsx' was built under R version 4.5.3 
+Warning messages:
+1: package 'sandwich' was built under R version 4.5.3 
+2: package 'lmtest' was built under R version 4.5.3 
+3: package 'zoo' was built under R version 4.5.3 
+4: package 'ggplot2' was built under R version 4.5.3 
+5: package 'car' was built under R version 4.5.3 
+6: package 'carData' was built under R version 4.5.3 
+Warning message:
+`geom_errorbarh()` was deprecated in ggplot2 4.0.0.
+i Please use the `orientation` argument of `geom_errorbar()` instead. 
+`height` was translated to `width`.
+60 revision outputs completed: ./output/clean_v4/revision
